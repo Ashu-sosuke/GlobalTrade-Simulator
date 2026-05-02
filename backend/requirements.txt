@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+motor
+pymongo
+pyjwt
+passlib[bcrypt]
+bcrypt==3.2.0
+python-dotenv
+reportlab
+pydantic
+pydantic-settings
